@@ -1,0 +1,587 @@
+/* body { */
+/* 	font-family: Arial, "Microsoft JhengHei", sans-serif; */
+/* 	background-color: #f4f6f8; */
+/* 	margin: 0; */
+/* 	padding: 30px; */
+/* 	color: #333333; */
+/* } */
+
+/* .container { */
+/* 	max-width: 1100px; */
+/* 	margin: 0 auto; */
+/* 	background-color: #ffffff; */
+/* 	padding: 24px 28px; */
+/* 	border-radius: 12px; */
+/* 	box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08); */
+/* } */
+
+/* h2, h3 { */
+/* 	margin-top: 0; */
+/* 	color: #222222; */
+/* } */
+
+/* .page-title { */
+/* 	margin-bottom: 20px; */
+/* 	padding-bottom: 12px; */
+/* 	border-bottom: 1px solid #dddddd; */
+/* } */
+
+/* .form-block { */
+/* 	background-color: #fafafa; */
+/* 	border: 1px solid #dddddd; */
+/* 	border-radius: 10px; */
+/* 	padding: 18px; */
+/* 	margin-bottom: 18px; */
+/* } */
+
+/* .form-row { */
+/* 	margin-bottom: 14px; */
+/* } */
+
+/* label { */
+/* 	display: inline-block; */
+/* 	width: 110px; */
+/* 	font-weight: bold; */
+/* } */
+
+/* input[type="text"], input[type="email"], input[type="password"], input[type="date"], */
+/* 	select { */
+/* 	width: 260px; */
+/* 	padding: 8px 10px; */
+/* 	border: 1px solid #cccccc; */
+/* 	border-radius: 6px; */
+/* 	font-size: 14px; */
+/* 	box-sizing: border-box; */
+/* } */
+
+/* input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus, */
+/* 	input[type="date"]:focus, select:focus { */
+/* 	outline: none; */
+/* 	border-color: #2f80ed; */
+/* 	box-shadow: 0 0 0 2px rgba(47, 128, 237, 0.15); */
+/* } */
+
+/* .btn, input[type="submit"], button { */
+/* 	display: inline-block; */
+/* 	padding: 8px 14px; */
+/* 	background-color: #2f80ed; */
+/* 	color: #ffffff; */
+/* 	border: none; */
+/* 	border-radius: 6px; */
+/* 	font-size: 14px; */
+/* 	text-decoration: none; */
+/* 	cursor: pointer; */
+/* } */
+
+/* .btn:hover, input[type="submit"]:hover, button:hover { */
+/* 	background-color: #1f6fd0; */
+/* } */
+
+/* .btn-secondary { */
+/* 	background-color: #6c757d; */
+/* } */
+
+/* .btn-secondary:hover { */
+/* 	background-color: #5a6268; */
+/* } */
+
+/* .btn-danger { */
+/* 	background-color: #d9534f; */
+/* } */
+
+/* .btn-danger:hover { */
+/* 	background-color: #c9302c; */
+/* } */
+
+/* .link-area { */
+/* 	margin-top: 18px; */
+/* } */
+
+/* .link-area a { */
+/* 	margin-right: 10px; */
+/* } */
+
+/* .error-msg { */
+/* 	color: #c0392b; */
+/* 	background-color: #fdecea; */
+/* 	border: 1px solid #f5c6cb; */
+/* 	padding: 10px 12px; */
+/* 	border-radius: 6px; */
+/* 	margin-bottom: 16px; */
+/* 	display: inline-block; */
+/* } */
+
+/* .table-wrap { */
+/* 	width: 100%; */
+/* 	overflow-x: auto; */
+/* } */
+
+/* table { */
+/* 	border-collapse: collapse; */
+/* 	min-width: 1200px; */
+/* 	background-color: #ffffff; */
+/* } */
+
+/* th, td { */
+/* 	border: 1px solid #dddddd; */
+/* 	padding: 9px 12px; */
+/* 	text-align: center; */
+/* 	white-space: nowrap; */
+/* } */
+
+/* th { */
+/* 	background-color: #eef3ff; */
+/* 	font-weight: bold; */
+/* } */
+
+/* tr:nth-child(even) { */
+/* 	background-color: #fafafa; */
+/* } */
+
+/* tr:hover { */
+/* 	background-color: #f1f7ff; */
+/* } */
+
+/* .created-time { */
+/* 	min-width: 0; */
+/* } */
+
+/* .action-cell form { */
+/* 	margin: 0; */
+/* } */
+
+/* .detail-table { */
+/* 	min-width: 0; */
+/* 	width: 100%; */
+/* 	max-width: 760px; */
+/* } */
+
+/* .detail-table th { */
+/* 	width: 130px; */
+/* 	text-align: left; */
+/* 	background-color: #eef3ff; */
+/* } */
+
+/* .detail-table td { */
+/* 	text-align: left; */
+/* } */
+
+/* .member-table { */
+/* 	min-width: 980px; */
+/* 	font-size: 13px; */
+/* } */
+
+/* .member-table th, .member-table td { */
+/* 	padding: 6px 8px; */
+/* } */
+
+/* .email-cell { */
+/* 	max-width: 210px; */
+/* 	overflow: hidden; */
+/* 	text-overflow: ellipsis; */
+/* } */
+
+/* .address-cell { */
+/* 	max-width: 160px; */
+/* 	overflow: hidden; */
+/* 	text-overflow: ellipsis; */
+/* } */
+
+/* .action-cell { */
+/* 	width: 70px; */
+/* } */
+
+/* .error-msg:empty { */
+/* 	display: none; */
+/* } */
+
+/* .inline-form { */
+/* 	display: flex; */
+/* 	align-items: center; */
+/* 	gap: 12px; */
+/* 	flex-wrap: wrap; */
+/* } */
+/* /* form-row有出現過margin-bottom: 14px; */ */
+/* .inline-form .form-row { */
+/* 	margin-bottom: 0; */
+/* } */
+
+/* .inline-form label { */
+/* 	width: auto; */
+/* 	min-width: 90px; */
+/* } */
+
+/* input[type="submit"].btn-danger { */
+/* 	background-color: #d9534f; */
+/* } */
+
+/* input[type="submit"].btn-danger:hover { */
+/* 	background-color: #c9302c; */
+/* } */
+
+/* /* */
+/* .photo-block { */
+/*     margin-bottom: 20px; */
+/*     padding: 16px; */
+/*     border: 1px solid #dddddd; */
+/*     border-radius: 10px; */
+/*     background-color: #fafafa; */
+/*     width: 180px; */
+/*     text-align: center; */
+/* } */
+
+/* .photo-title { */
+/*     font-weight: bold; */
+/*     margin-bottom: 10px; */
+/* } */
+
+/* .member-photo { */
+/*     width: 140px; */
+/*     height: 140px; */
+/*     object-fit: cover; */
+/*     border-radius: 8px; */
+/*     border: 1px solid #cccccc; */
+/* } */
+
+/* .no-photo { */
+/*     color: #777777; */
+/*     padding: 40px 0; */
+/* }*/ */
+
+/* .photo-cell { */
+/*     min-width: 280px; */
+/*     overflow: visible; */
+/* } */
+
+/* /* .photo-cell .member-photo { */ */
+/* /*     display: block; */ */
+/* /*     max-width: 240px; */ */
+/* /*     max-height: 240px; */ */
+/* /*     width: auto; */ */
+/* /*     height: auto; */ */
+/* /*     margin: 0 auto; */ */
+/* /*     object-fit: contain; */ */
+/* /* } */ */
+
+/* table th:nth-child(4), */
+/* table td:nth-child(4) { */
+/*     width: 90px !important; */
+/*     min-width: 90px !important; */
+/*     max-width: 90px !important; */
+/*     text-align: center; */
+/*     white-space: nowrap; */
+/* } */
+
+/* .photo-cell { */
+/*     width: 90px !important; */
+/*     min-width: 90px !important; */
+/*     max-width: 90px !important; */
+/*     text-align: center; */
+/*     white-space: nowrap; */
+/* } */
+
+/* .photo-cell .member-photo { */
+/*     display: block; */
+/*     width: 45px; */
+/*     height: 45px; */
+/*     margin: 0 auto; */
+/*     object-fit: contain; */
+/*     border-radius: 4px; */
+/*     border: 1px solid #cccccc; */
+/* } */
+
+body {
+	font-family: Arial, "Microsoft JhengHei", sans-serif;
+	background-color: #f4f6f8;
+	margin: 0;
+	padding: 30px;
+	color: #333333;
+}
+
+.container {
+	max-width: 1100px;
+	margin: 0 auto;
+	background-color: #ffffff;
+	padding: 24px 28px;
+	border-radius: 12px;
+	box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2, h3 {
+	margin-top: 0;
+	color: #222222;
+}
+
+.page-title {
+	margin-bottom: 20px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid #dddddd;
+}
+
+.form-block {
+	background-color: #fafafa;
+	border: 1px solid #dddddd;
+	border-radius: 10px;
+	padding: 18px;
+	margin-bottom: 18px;
+}
+
+.form-row {
+	margin-bottom: 14px;
+}
+
+label {
+	display: inline-block;
+	width: 110px;
+	font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select {
+	width: 260px;
+	padding: 8px 10px;
+	border: 1px solid #cccccc;
+	border-radius: 6px;
+	font-size: 14px;
+	box-sizing: border-box;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="date"]:focus,
+select:focus {
+	outline: none;
+	border-color: #2f80ed;
+	box-shadow: 0 0 0 2px rgba(47, 128, 237, 0.15);
+}
+
+.btn,
+input[type="submit"],
+button {
+	display: inline-block;
+	padding: 8px 14px;
+	background-color: #2f80ed;
+	color: #ffffff;
+	border: none;
+	border-radius: 6px;
+	font-size: 14px;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.btn:hover,
+input[type="submit"]:hover,
+button:hover {
+	background-color: #1f6fd0;
+}
+
+.btn-secondary {
+	background-color: #6c757d;
+}
+
+.btn-secondary:hover {
+	background-color: #5a6268;
+}
+
+.btn-danger {
+	background-color: #d9534f;
+}
+
+.btn-danger:hover {
+	background-color: #c9302c;
+}
+
+input[type="submit"].btn-danger {
+	background-color: #d9534f;
+}
+
+input[type="submit"].btn-danger:hover {
+	background-color: #c9302c;
+}
+
+.link-area {
+	margin-top: 18px;
+}
+
+.link-area a {
+	margin-right: 10px;
+}
+
+.error-msg {
+	color: #c0392b;
+	background-color: #fdecea;
+	border: 1px solid #f5c6cb;
+	padding: 10px 12px;
+	border-radius: 6px;
+	margin-bottom: 16px;
+	display: inline-block;
+}
+
+.error-msg:empty {
+	display: none;
+}
+
+.table-wrap {
+	width: 100%;
+	overflow-x: auto;
+}
+
+table {
+	border-collapse: collapse;
+	min-width: 1200px;
+	background-color: #ffffff;
+}
+
+th,
+td {
+	border: 1px solid #dddddd;
+	padding: 9px 12px;
+	text-align: center;
+	white-space: nowrap;
+}
+
+th {
+	background-color: #eef3ff;
+	font-weight: bold;
+}
+
+tr:nth-child(even) {
+	background-color: #fafafa;
+}
+
+tr:hover {
+	background-color: #f1f7ff;
+}
+
+.created-time {
+	min-width: 0;
+}
+
+.action-cell {
+	width: 70px;
+}
+
+.action-cell form {
+	margin: 0;
+}
+
+.inline-form {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.inline-form .form-row {
+	margin-bottom: 0;
+}
+
+.inline-form label {
+	width: auto;
+	min-width: 90px;
+}
+
+.member-table {
+	min-width: 980px;
+	font-size: 13px;
+}
+
+.member-table th,
+.member-table td {
+	padding: 6px 8px;
+}
+
+.email-cell {
+	max-width: 210px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.address-cell {
+	max-width: 160px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.detail-table {
+	min-width: 0;
+	width: 100%;
+}
+
+.detail-table th {
+	text-align: center;
+	background-color: #eef3ff;
+}
+
+.detail-table td {
+	text-align: center;
+}
+
+/* 全部查詢頁：會員照片欄位 */
+.member-table th:nth-child(4),
+.member-table td:nth-child(4) {
+	width: 160px;
+	min-width: 160px;
+	max-width: 160px;
+	text-align: center;
+	white-space: nowrap;
+}
+
+/* 全部查詢頁：照片格 */
+.photo-cell {
+	width: 160px;
+	min-width: 160px;
+	max-width: 160px;
+	text-align: center;
+	white-space: nowrap;
+	vertical-align: middle;
+}
+
+/* 全部查詢頁：會員照片縮圖，不裁切 */
+.photo-cell .member-photo {
+	display: block;
+	max-width: 120px;
+	max-height: 120px;
+	width: auto;
+	height: auto;
+	margin: 0 auto;
+	object-fit: contain;
+	border-radius: 4px;
+	border: 1px solid #cccccc;
+}
+
+/* 單筆查詢頁：照片欄位 */
+.detail-photo-cell {
+	width: 260px;
+	min-width: 260px;
+	max-width: 260px;
+	text-align: center;
+	vertical-align: middle;
+	white-space: nowrap;
+}
+
+/* 單筆查詢頁：大照片，不裁切，等比例縮小 */
+.detail-photo {
+	display: block;
+	max-width: 240px;
+	max-height: 240px;
+	width: auto;
+	height: auto;
+	margin: 0 auto;
+	object-fit: contain;
+	border-radius: 6px;
+	border: 1px solid #cccccc;
+}
+
+.checkbox-label {
+	width: auto;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-weight: bold;
+}
+
